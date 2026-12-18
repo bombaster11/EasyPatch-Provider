@@ -11,7 +11,7 @@ As your project grows, downloading all its files, uploading them to an LLM, and 
 ### How to use it
 
 1. Download the Easy Patch Manager ZIP archive.
-2. Extract it into its own folder (not inside your project folder).
+2. Extract it into your project folder.
 3. Run `APPLY_PATCH.bat`.
 4. Select your project's root directory and the ZIP patch you want to apply.
 5. Done! Existing files are updated, new files are added, and backups are created automatically.
